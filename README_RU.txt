@@ -37,3 +37,4 @@ url = https://ВАШ-САЙТ.netlify.app/.netlify/functions/telegram-webhook
 secret_token = значение TELEGRAM_WEBHOOK_SECRET
 
 Никогда не отправляйте BOT_TOKEN или SUPABASE_SERVICE_ROLE_KEY кому-либо.
+
